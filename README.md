@@ -1,8 +1,16 @@
-# Restaurar Menu de Contexto Clássico do Windows 10 no Windows 11
+# Restaurar o Menu de Contexto Clássico do Windows 10 no Windows 11
 
-Este script habilita o menu de contexto clássico do Windows 10 no Windows 11, eliminando a necessidade de clicar em **"Mostrar mais opções"** para acessar todas as opções disponíveis no clique com o botão direito. [1](https://projel5-my.sharepoint.com/personal/quevem_cruz_retaprojel_com_br/Documents/Arquivos%20de%20Microsoft%20Copilot%20Chat/desable_context_menu_w11.txt)
+## 📋 Descrição
 
-## 📄 O que o script faz
+Este script foi criado para habilitar o menu de contexto clássico do Windows 10 no Windows 11.
+
+Por padrão, o Windows 11 utiliza um novo menu de contexto simplificado ao clicar com o botão direito do mouse em arquivos, pastas ou na área de trabalho. Para acessar todas as opções tradicionais, normalmente é necessário clicar em **"Mostrar mais opções"**.
+
+Ao executar este script, o Windows volta a exibir diretamente o menu de contexto clássico, semelhante ao utilizado no Windows 10. [1](https://projel5-my.sharepoint.com/personal/quevem_cruz_retaprojel_com_br/Documents/Arquivos%20de%20Microsoft%20Copilot%20Chat/desable_context_menu_w11.txt)
+
+---
+
+## 🔧 O que o script faz
 
 O script executa os seguintes comandos:
 
